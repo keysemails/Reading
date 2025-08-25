@@ -296,9 +296,6 @@
 * Bird by Bird - Anne Lamott
 * Upstream - Mary Oliver
 
-### **Writing & Storytelling**
-
-* Daemon Voices - Philip Pullman
 
 ### **Literature**
 
@@ -338,9 +335,6 @@
 * Stella Maris (The Passenger, #2) - Cormac McCarthy
 * Blood Meridian, or, the Evening Redness in the West - Cormac McCarthy
 
-### **Fantasy**
-
-* The Lost Years (Merlin, #1) - T.A. Barron
 
 ---
 
